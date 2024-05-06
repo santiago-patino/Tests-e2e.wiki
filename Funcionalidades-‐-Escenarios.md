@@ -19,4 +19,10 @@
    - Editar una page con todos sus datos, publicar y visualizar en web site
    - Eliminar page que se encuentra en nav bar e intentar acceder por nav bar o url
    - Crear page, configurar nav y validar que sea accesible
+5. Cambio de contraseña:
+   - Cambiar contraseña con contraseña vieja invalida y nueva contraseña
+   - Cambiar contraseña con contraseña vieja vacía y nueva contraseña
+   - Cambiar contraseña con contraseña vieja y contraseñas nuevas diferentes
+   - Cambio de contraseña con contraseña vieja y contraseñas nuevas vacías
+   - Cambio de contraseña exitoso
 
