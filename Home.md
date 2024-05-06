@@ -36,4 +36,4 @@ En la raiz del proyecto, ejecutar los siguientes commandos:
 3. Ejecutar `npx cypress run`.
 
 ### Funcionalidades - Escenarios
-[Funcionalidades - Escenarios](Funcionalidades - Escenarios)
+[Funcionalidades - Escenarios](Funcionalidades-‐-Escenarios)
