@@ -18,4 +18,5 @@
    - Crear page draft con todos sus datos, utilizar url en nav bar y visualizar desde web site
    - Editar una page con todos sus datos, publicar y visualizar en web site
    - Eliminar page que se encuentra en nav bar e intentar acceder por nav bar o url
+   - Crear page, configurar nav y validar que sea accesible
 
