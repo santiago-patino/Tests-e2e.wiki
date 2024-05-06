@@ -34,3 +34,6 @@ En la raiz del proyecto, ejecutar los siguientes commandos:
 1. Ir a la carpeta de cypress con `cd cypress`.
 2. Instalar con `npm i`.
 3. Ejecutar `npx cypress run`.
+
+### Funcionalidades
+* [Funcionalidades](Funcionalidades)
