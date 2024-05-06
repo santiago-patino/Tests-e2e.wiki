@@ -40,3 +40,6 @@ En la raiz del proyecto, ejecutar los siguientes commandos:
 
 ### Análisis de herramientas
 [Análisis de herramientas](Análisis-de-herramientas)
+
+### Estrategias de pruebas
+[Estrategias de pruebas](Estrategias-de-pruebas)
