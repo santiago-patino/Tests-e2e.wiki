@@ -35,5 +35,5 @@ En la raiz del proyecto, ejecutar los siguientes commandos:
 2. Instalar con `npm i`.
 3. Ejecutar `npx cypress run`.
 
-### Funcionalidades
-* [Funcionalidades](Funcionalidades)
+### Funcionalidades - Escenarios
+[Funcionalidades](Funcionalidades - Escenarios)
