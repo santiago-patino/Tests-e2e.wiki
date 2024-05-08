@@ -11,14 +11,14 @@
    - Crear un nuevo post con titulo y descripcion aleatorios
    - Añadir tag a un nuevo post
    - Publicar post y validar que el sitio se visualize correctamente
-   - Editar un post y validar la modificacion
+   - Editar un post y validar la modificación
    - Eliminar post y validar que ya no aparezca en los posts
 4. Pages:
-   - Crear una page con todos sus datos, publicar y visualizar en web site
-   - Crear page draft con todos sus datos, utilizar url en nav bar y visualizar desde web site
-   - Editar una page con todos sus datos, publicar y visualizar en web site
-   - Eliminar page que se encuentra en nav bar e intentar acceder por nav bar o url
-   - Crear page, configurar nav y validar que sea accesible
+   - Crear una page con todos sus datos, publicar y visualizar
+   - Crear y editar una page con todos sus datos, actualizar y visualizar
+   - Crear, eliminar page y validar que no se encuentre page
+   - Crear page draft con todos sus datos e intentar visualizar
+   - Crear page, configurar nav y validar que sea accesible 
 5. Cambio de contraseña:
    - Cambiar contraseña con contraseña vieja invalida y nueva contraseña
    - Cambiar contraseña con contraseña vieja vacía y nueva contraseña
