@@ -2,10 +2,13 @@
 -------
 
 ## Participantes:
-- Edna Katherine Conde Vega - e.condev@uniandes.edu.co
-- Jhon Fernando Ávila Uribe - jf.avila@uniandes.edu.co
-- Manuel Guillermo Sánchez Ballén - mg.sanchezb1@uniandes.edu.co
-- Santiago Patiño Hernandez - s.patino@uniandes.edu.co
+| Nombre    | Correo Electrónico     |
+|-------------|-------------------------|
+| Edna Katherine Conde Vega    | e.condev@uniandes.edu.co             |
+| Jhon Fernando Ávila Uribe    | jf.avila@uniandes.edu.co             |
+| Manuel Guillermo Sánchez Ballén | mg.sanchezb1@uniandes.edu.co       |
+| Santiago Patiño Hernandez    | s.patino@uniandes.edu.co             |
+
 
 ## Url del sitio:
 https://ghost-xefe.onrender.com/
