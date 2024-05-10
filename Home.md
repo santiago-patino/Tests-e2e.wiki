@@ -41,8 +41,11 @@ En la raiz del proyecto, ejecutar los siguientes commandos:
 ### Funcionalidades - Escenarios
 [Funcionalidades - Escenarios](Funcionalidades-‐-Escenarios)
 
-### Análisis de herramientas Semana 5
-[Análisis de herramientas de pruebas](Análisis-de-herramientas-de-pruebas)
+### Análisis de herramientas Semana 5 
+[Análisis de herramientas E2E](Análisis-de-herramientas-E2E)
+
+### Análisis de herramientas Semana 6
+[Análisis de herramientas VRT](Análisis-de-herramientas-VRT)
 
 ### Estrategias de pruebas
 [Estrategias de pruebas](Estrategias-de-pruebas)
