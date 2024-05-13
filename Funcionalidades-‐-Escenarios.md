@@ -28,3 +28,26 @@
    18. Cambiar contraseña con contraseña vieja y contraseñas nuevas diferentes
    19. Cambio de contraseña con contraseña vieja y contraseñas nuevas vacías
    20. Cambio de contraseña exitoso
+
+----------------------------
+
+## Funcionalidades - Escenarios Semana 6 (Regresión visual)
+### Members:
+
+   1. Crear un member con datos vacíos y verificar que se recibe un error **(Escenario 2)**
+   2. Crear un member con datos inválidos y verificar que se recibe un error **(Escenario 3)**
+### Posts:
+
+   3. Crear un nuevo post, publicarlo y validar que se visualice **(Escenario 7)**
+   4. Eliminar post y validar que ya no aparezca en los posts **(Escenario 10)**
+### Page:
+
+   5. Crear una page con todos sus datos, publicar y Validar creación **(Escenario 11)**
+   6. Crear, eliminar page y validar que no se encuentre page **(Escenario 13)**
+   7. Crear page y validar que sea accesible  **(Escenario 15)**
+
+### Cambio contraseña:
+
+8. Cambiar contraseña con contraseña vieja invalida y nueva contraseña **(Escenario 16)**
+9. Cambiar contraseña con contraseña vieja y contraseñas nuevas diferentes **(Escenario 18)**
+10. Cambio de contraseña exitoso  **(Escenario 20)**
