@@ -105,5 +105,7 @@ Comentario:
 ### Análisis de herramientas Semana 6
 [Análisis de herramientas VRT](Análisis-de-herramientas-VRT)
 
+Video analisis Semana 6: https://youtu.be/Bq1CLC7RrVA
+
 ### Estrategias de pruebas
 [Estrategias de pruebas](Estrategias-de-pruebas)
