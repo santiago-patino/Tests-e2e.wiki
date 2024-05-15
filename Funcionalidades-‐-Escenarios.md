@@ -71,4 +71,4 @@ Los 120 escenarios ejecutados, con su respectiva estrategia de generación de da
 
 | # |Escenario|Ubicación|Funcionalidad|Estrategia|
 |---|---------|---------|-------------|----------|
-| 6 |26. Crear un nuevo post, validar que se cree como borrador | |Posts|a-priori|
+| 6 |26. Crear un nuevo post, validar que se cree como borrador | cypress\5.14\cypress\integration\resource\26-escenario.feature |Posts|a-priori|
