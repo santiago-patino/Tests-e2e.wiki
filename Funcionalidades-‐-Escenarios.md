@@ -52,6 +52,10 @@
 9. Cambiar contraseña con contraseña vieja y contraseñas nuevas diferentes **(Escenario 18)**
 10. Cambio de contraseña exitoso  **(Escenario 20)**
 
+----------------------------
+
+## Funcionalidades - Escenarios Semana 7
+
 ## Estrategias de generación de datos
   
 ### 1. Estrategia pool de datos a-priori
