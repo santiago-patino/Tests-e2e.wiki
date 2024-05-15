@@ -51,3 +51,22 @@
 8. Cambiar contraseña con contraseña vieja invalida y nueva contraseña **(Escenario 16)**
 9. Cambiar contraseña con contraseña vieja y contraseñas nuevas diferentes **(Escenario 18)**
 10. Cambio de contraseña exitoso  **(Escenario 20)**
+
+## Estrategias de generación de datos
+  
+### 1. Estrategia pool de datos a-priori
+
+  
+### 2. Estrategia pool de datos (pseudo) aleatorio dinámico
+
+  
+### 3. Estrategia escenario aleatorio.
+ 
+ 
+## Escenarios
+
+Los 120 escenarios ejecutados, con su respectiva estrategia de generación de datos
+
+| # |Escenario|Ubicación|Funcionalidad|Estrategia|
+|---|---------|---------|-------------|----------|
+| 6 |26. Crear un nuevo post, validar que se cree como borrador | |Posts|a-priori|
