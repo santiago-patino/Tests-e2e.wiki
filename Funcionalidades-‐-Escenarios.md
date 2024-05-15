@@ -54,9 +54,7 @@
 
 ----------------------------
 
-## Funcionalidades - Escenarios Semana 7
-
-## Estrategias de generación de datos
+## Funcionalidades - Escenarios Semana 7 (Estrategias de generación de datos)
   
 ### 1. Estrategia pool de datos a-priori
 
