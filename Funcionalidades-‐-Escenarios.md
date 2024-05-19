@@ -94,7 +94,7 @@ Para ejecutar los escenarios de cypress debe ejecutar los siguientes comandos. R
 
 - Pseudo: (20)
 
-    Para ejecutar los escenarios tipo pseudo ejecuté el siguiente comando:
+    Para ejecutar los escenarios tipo pseudo ejecute el siguiente comando:
 
     `npx cypress run --config '{"testFiles":["**/{41..60}-escenario.feature"]}'`
 
@@ -102,7 +102,7 @@ Para ejecutar los escenarios de cypress debe ejecutar los siguientes comandos. R
 
 - Aleatorios: (20)
 
-    Para ejecutar los escenarios tipo aleatorio ejecuté el siguiente comando:
+    Para ejecutar los escenarios tipo aleatorio ejecute el siguiente comando:
 
     `npx cypress run --config '{"testFiles":["**/{61..80}-escenario.feature"]}'`
 
@@ -111,6 +111,7 @@ Para ejecutar los escenarios de cypress debe ejecutar los siguientes comandos. R
 O si desea ejecutar un solo escenario puede usar el comando `npx cypress run --spec "cypress/integration/resource/#-escenario.feature"`, por ejemplo, para el escenario 21 el comando sería `npx cypress run --spec "cypress/integration/resource/21-escenario.feature"`
 
 ### Escenarios en kraken: (60 escenarios)
+Para ejecutar los escenarios primero seleccione los que desea ejecutar con los comandos que se mencionan a continuación y luego de eso ejecute `npx kraken-node run`
 
 - A priori: (20)
 
