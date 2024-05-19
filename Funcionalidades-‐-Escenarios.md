@@ -82,7 +82,8 @@ Los escenarios están divididos: 60 escenarios en cypress y 60 en kraken
 
 ### Escenarios en cypress: (60 escenarios)
 
-Para ejecutar los escenarios de cypress debe ejecutar los siguientes comandos. Recuerde haber realizado todo el proceso de instalación detallado anteriormente
+Para ejecutar los escenarios de cypress recuerde haber realizado todo el proceso de instalación detallado en el Readme. 
+Luego de ubicarse en la carpeta cypress/5.14 con `cd cypress` y `cd 5.14`, seleccione los escenarios que desea ejecutar como se explica a continuación.
 
 - A priori: (20)
 
@@ -98,7 +99,7 @@ Para ejecutar los escenarios de cypress debe ejecutar los siguientes comandos. R
 
     `npx cypress run --config '{"testFiles":["**/{41..60}-escenario.feature"]}'`
 
-    Este comando ejecutará 20 escenarios del tipo pseudo aleatorio
+    Este comando ejecutará 20 escenarios del tipo pseudoaleatorio
 
 - Aleatorios: (20)
 
@@ -111,7 +112,7 @@ Para ejecutar los escenarios de cypress debe ejecutar los siguientes comandos. R
 O si desea ejecutar un solo escenario puede usar el comando `npx cypress run --spec "cypress/integration/resource/#-escenario.feature"`, por ejemplo, para el escenario 21 el comando sería `npx cypress run --spec "cypress/integration/resource/21-escenario.feature"`
 
 ### Escenarios en kraken: (60 escenarios)
-Para ejecutar los escenarios primero seleccione los que desea ejecutar con los comandos que se mencionan a continuación y luego de eso ejecute `npx kraken-node run`
+Para ejecutar los escenarios recuerde haber realizado todo el proceso de instalación detallado en el Readme. Ubicándose dentro del directorio con `cd kraken`, primero seleccione los escenarios que desea ejecutar con los comandos que se mencionan a continuación y luego de eso ejecute `npx kraken-node run`
 
 - A priori: (20)
 
