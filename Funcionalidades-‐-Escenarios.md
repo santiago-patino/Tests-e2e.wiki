@@ -67,9 +67,47 @@ Para esta estrategia se utilizo las api's que ofrece Mockaroo:
 - Posts: https://my.api.mockaroo.com/posts.json?key=5092dc40
   
 ### 3. Estrategia escenario aleatorio.
- 
+
  
 ## Escenarios
+
+Escenarios en cypress: (60 escenarios)
+
+A priori: (20)
+
+`npx cypress run --config '{"testFiles":["**/{21..40}-escenario.feature"]}'`
+
+Pseudo: (20)
+
+`npx cypress run --config '{"testFiles":["**/{41..60}-escenario.feature"]}'`
+
+Aleatorios: (20)
+
+`npx cypress run --config '{"testFiles":["**/{61..80}-escenario.feature"]}'`
+
+Escenarios en kraken: (60 escenarios)
+
+A priori: (20)
+
+(Seleccionar escenarios a priori posts)
+
+`npm run func -- 6`
+
+Pseudo: (20)
+
+(Seleccionar escenarios pseudo a priori posts)
+
+npm run func -- 10
+
+Aleatorios: (20)
+
+(Seleccionar escenarios a priori members)
+
+`npm run func -- 13`
+
+(Seleccionar escenarios a priori posts)
+
+`npm run func -- 14`
 
 Los 120 escenarios ejecutados, con su respectiva estrategia de generación de datos
 
