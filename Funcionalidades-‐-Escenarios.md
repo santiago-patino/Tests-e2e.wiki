@@ -133,9 +133,21 @@ Para ejecutar los escenarios recuerde haber realizado todo el proceso de instala
 
 - Pseudo: (20)
 
+    (Seleccionar escenarios pseudoaleatorios members)
+
+    `npm run func -- 9`
+
     (Seleccionar escenarios pseudoaleatorios posts)
 
     `npm run func -- 10`
+
+    (Seleccionar escenarios pseudoaleatorios pages)
+
+    `npm run func -- 11`
+
+    (Seleccionar escenarios pseudoaleatorios cambiar contraseña)
+
+    `npm run func -- 12`
 
 - Aleatorios: (20)
 
@@ -146,6 +158,14 @@ Para ejecutar los escenarios recuerde haber realizado todo el proceso de instala
     (Seleccionar escenarios aleatorios posts)
 
     `npm run func -- 14`
+
+    (Seleccionar escenarios aleatorios pages)
+
+    `npm run func -- 15`
+
+    (Seleccionar escenarios aleatorios cambiar contraseña)
+
+    `npm run func -- 16`
 
 Los 120 escenarios ejecutados, con su respectiva estrategia de generación de datos
 
