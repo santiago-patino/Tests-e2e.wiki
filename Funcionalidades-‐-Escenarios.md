@@ -84,53 +84,53 @@ Los escenarios están divididos 60 escenarios en cypress y 60 en kraken
 
 Para ejecutar los escenarios de cypress debe ejecutar los siguientes comandos. Recuerde haber realizado todo el proceso de instalación detallado anteriormente
 
-A priori: (20)
+- A priori: (20)
 
-Para ejecutar los escenarios tipo a priori ejecuté el siguiente comando:
+    Para ejecutar los escenarios tipo a priori ejecuté el siguiente comando:
 
-`npx cypress run --config '{"testFiles":["**/{21..40}-escenario.feature"]}'`
+    `npx cypress run --config '{"testFiles":["**/{21..40}-escenario.feature"]}'`
 
-Este comando ejecutará 20 escenarios del tipo a priori
+     Este comando ejecutará 20 escenarios del tipo a priori
 
-Pseudo: (20)
+- Pseudo: (20)
 
-Para ejecutar los escenarios tipo pseudo ejecuté el siguiente comando:
+    Para ejecutar los escenarios tipo pseudo ejecuté el siguiente comando:
 
-`npx cypress run --config '{"testFiles":["**/{41..60}-escenario.feature"]}'`
+    `npx cypress run --config '{"testFiles":["**/{41..60}-escenario.feature"]}'`
 
-Este comando ejecutará 20 escenarios del tipo pseudo aleatorio
+    Este comando ejecutará 20 escenarios del tipo pseudo aleatorio
 
-Aleatorios: (20)
+- Aleatorios: (20)
 
-Para ejecutar los escenarios tipo aleatorio ejecuté el siguiente comando:
+    Para ejecutar los escenarios tipo aleatorio ejecuté el siguiente comando:
 
-`npx cypress run --config '{"testFiles":["**/{61..80}-escenario.feature"]}'`
+    `npx cypress run --config '{"testFiles":["**/{61..80}-escenario.feature"]}'`
 
-Este comando ejecutará 20 escenarios del tipo aleatorio
+    Este comando ejecutará 20 escenarios del tipo aleatorio
 
 ### Escenarios en kraken: (60 escenarios)
 
-A priori: (20)
+- A priori: (20)
 
-(Seleccionar escenarios a priori posts)
+    (Seleccionar escenarios a priori posts)
 
-`npm run func -- 6`
+    `npm run func -- 6`
 
-Pseudo: (20)
+- Pseudo: (20)
 
-(Seleccionar escenarios pseudo a priori posts)
+    (Seleccionar escenarios pseudo a priori posts)
 
-`npm run func -- 10`
+    `npm run func -- 10`
 
-Aleatorios: (20)
+- Aleatorios: (20)
 
-(Seleccionar escenarios a priori members)
+    (Seleccionar escenarios a priori members)
 
-`npm run func -- 13`
+    `npm run func -- 13`
 
-(Seleccionar escenarios a priori posts)
+    (Seleccionar escenarios a priori posts)
 
-`npm run func -- 14`
+    `npm run func -- 14`
 
 Los 120 escenarios ejecutados, con su respectiva estrategia de generación de datos
 
