@@ -59,15 +59,19 @@
 ### 1. Estrategia pool de datos a-priori
 Para esta estrategia se utilizó la herramienta de generación de datos Mockaroo.
 Se generaron 1000 registros de datos estas almacenados en el directorio:
+
 cypress escenarios: `cypress\5.14\cypress\integration\data`
+
 kraken escenarios: `kraken\features\web\data`
 
 ### 2. Estrategia pool de datos (pseudo) aleatorio dinámico
 Para esta estrategia se utilizo las api's que ofrece Mockaroo:
 - Posts: https://my.api.mockaroo.com/posts.json?key=5092dc40
+- Members valid data: https://my.api.mockaroo.com/members_api.json?key=8953aa80
   
 ### 3. Estrategia escenario aleatorio.
 Para esta estrategia se utilizó la librería faker. La librería contiene diferentes módulos que permiten la generación de datos aleatorios tanto en Cypress como en Kraken. 
+
 https://fakerjs.dev/
  
 ## Escenarios
