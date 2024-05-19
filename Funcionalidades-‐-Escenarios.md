@@ -71,7 +71,7 @@ Para esta estrategia se utilizo las api's que ofrece Mockaroo:
  
 ## Escenarios
 
-Escenarios en cypress: (60 escenarios)
+### Escenarios en cypress: (60 escenarios)
 
 A priori: (20)
 
@@ -85,7 +85,7 @@ Aleatorios: (20)
 
 `npx cypress run --config '{"testFiles":["**/{61..80}-escenario.feature"]}'`
 
-Escenarios en kraken: (60 escenarios)
+### Escenarios en kraken: (60 escenarios)
 
 A priori: (20)
 
