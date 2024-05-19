@@ -97,7 +97,7 @@ Pseudo: (20)
 
 (Seleccionar escenarios pseudo a priori posts)
 
-npm run func -- 10
+`npm run func -- 10`
 
 Aleatorios: (20)
 
