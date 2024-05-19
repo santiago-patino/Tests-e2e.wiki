@@ -115,24 +115,35 @@ O si desea ejecutar un solo escenario puede usar el comando `npx cypress run --s
 Para ejecutar los escenarios recuerde haber realizado todo el proceso de instalación detallado en el Readme. Ubicándose dentro del directorio con `cd kraken`, primero seleccione los escenarios que desea ejecutar con los comandos que se mencionan a continuación y luego de eso ejecute `npx kraken-node run`
 
 - A priori: (20)
+    (Seleccionar escenarios a priori members)
+
+    `npm run func -- 5`
 
     (Seleccionar escenarios a priori posts)
 
     `npm run func -- 6`
+    
+    (Seleccionar escenarios a priori pages)
+
+    `npm run func -- 7`
+    
+    (Seleccionar escenarios a priori cambiar contraseña)
+
+    `npm run func -- 8`
 
 - Pseudo: (20)
 
-    (Seleccionar escenarios pseudo a priori posts)
+    (Seleccionar escenarios pseudoaleatorios posts)
 
     `npm run func -- 10`
 
 - Aleatorios: (20)
 
-    (Seleccionar escenarios a priori members)
+    (Seleccionar escenarios aleatorios members)
 
     `npm run func -- 13`
 
-    (Seleccionar escenarios a priori posts)
+    (Seleccionar escenarios aleatorios posts)
 
     `npm run func -- 14`
 
