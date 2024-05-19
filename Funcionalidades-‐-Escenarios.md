@@ -78,7 +78,7 @@ https://fakerjs.dev/
  
 ## Ejecucion Escenarios Semana 7 paso a paso
 
-Los escenarios están divididos 60 escenarios en cypress y 60 en kraken
+Los escenarios están divididos: 60 escenarios en cypress y 60 en kraken
 
 ### Escenarios en cypress: (60 escenarios)
 
@@ -86,7 +86,7 @@ Para ejecutar los escenarios de cypress debe ejecutar los siguientes comandos. R
 
 - A priori: (20)
 
-    Para ejecutar los escenarios tipo a priori ejecuté el siguiente comando:
+    Para ejecutar los escenarios tipo a priori ejecute el siguiente comando:
 
     `npx cypress run --config '{"testFiles":["**/{21..40}-escenario.feature"]}'`
 
@@ -107,6 +107,8 @@ Para ejecutar los escenarios de cypress debe ejecutar los siguientes comandos. R
     `npx cypress run --config '{"testFiles":["**/{61..80}-escenario.feature"]}'`
 
     Este comando ejecutará 20 escenarios del tipo aleatorio
+
+O si desea ejecutar un solo escenario puede usar el comando `npx cypress run --spec "cypress/integration/resource/#-escenario.feature"`, por ejemplo, para el escenario 21 el comando sería `npx cypress run --spec "cypress/integration/resource/21-escenario.feature"`
 
 ### Escenarios en kraken: (60 escenarios)
 
