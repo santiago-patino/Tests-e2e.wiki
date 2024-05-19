@@ -67,7 +67,8 @@ Para esta estrategia se utilizo las api's que ofrece Mockaroo:
 - Posts: https://my.api.mockaroo.com/posts.json?key=5092dc40
   
 ### 3. Estrategia escenario aleatorio.
-
+Para esta estrategia se utilizó la librería faker. La librería contiene diferentes módulos que permiten la generación de datos aleatorios tanto en Cypress como en Kraken. 
+https://fakerjs.dev/
  
 ## Escenarios
 
