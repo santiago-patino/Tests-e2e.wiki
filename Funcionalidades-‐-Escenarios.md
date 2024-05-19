@@ -67,6 +67,7 @@ kraken escenarios: `kraken\features\web\data`
 ### 2. Estrategia pool de datos (pseudo) aleatorio dinámico
 Para esta estrategia se utilizaron las api's que ofrece Mockaroo:
 - Posts: https://my.api.mockaroo.com/posts.json?key=5092dc40
+- Pages: https://my.api.mockaroo.com/pages.json?key=adf0ee10
 - Members valid data: https://my.api.mockaroo.com/members_api.json?key=8953aa80
 - Members invalid data: https://my.api.mockaroo.com/members_invalidad_data.json?key=8953aa80
   
