@@ -76,9 +76,13 @@ Para esta estrategia se utilizó la librería faker. La librería contiene difer
 
 https://fakerjs.dev/
  
-## Escenarios
+## Ejecucion Escenarios Semana 7 paso a paso
+
+Los escenarios están divididos 60 escenarios en cypress y 60 en kraken
 
 ### Escenarios en cypress: (60 escenarios)
+
+Para ejecutar los escenarios de cypress debe ejecutar los siguientes comandos
 
 A priori: (20)
 
