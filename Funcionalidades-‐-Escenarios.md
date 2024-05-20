@@ -72,9 +72,15 @@ Para esta estrategia se utilizaron las api's que ofrece Mockaroo:
 - Members invalid data: https://my.api.mockaroo.com/members_invalidad_data.json?key=8953aa80
   
 ### 3. Estrategia escenario aleatorio.
-Para esta estrategia se utilizó la librería faker. La librería contiene diferentes módulos que permiten la generación de datos aleatorios tanto en Cypress como en Kraken. 
+Para esta estrategia se utilizó la librería faker. La librería contiene diferentes módulos que permiten la generación de datos aleatorios tanto en Cypress como en Kraken. https://fakerjs.dev/
 
-https://fakerjs.dev/
+Para el caso de cypress se instaló faker con el siguiente comando: (Recuerde ubicarse en el directorio principal de cypress `cd cypress`)
+
+`npm install @faker-js/faker@8.4.1`
+
+Para el caso de kraken, esta librería NPM [@faker-js/faker](https://github.com/faker-js/faker) ya se encuentra instalada por defecto, así que con haber instalado las dependencias principales indicadas en pasos anteriores no tendrá ningún problema en ejecutar los escenarios
+
+
  
 ## Ejecucion Escenarios Semana 7 paso a paso
 
