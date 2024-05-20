@@ -277,7 +277,7 @@ ID | Archivo | Funcionalidad | Escenario | Estrategia | Ubicación | Herramienta
 97 | 12 | Cambiar contraseña | Cambiar contraseña con contraseña vieja vacía y nueva contraseña  | Pseudo | kraken/features/12 - Cambiar_contrasena-pseudo.feature  | Kraken | Jhon Avila
 98 | 12 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja y contraseñas nuevas diferentes  | Pseudo | kraken/features/12 - Cambiar_contrasena-pseudo.feature  | Kraken | Jhon Avila
 99 | 12 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja y contraseñas nuevas con longitud invalida  | Pseudo | kraken/features/12 - Cambiar_contrasena-pseudo.feature  | Kraken | Jhon Avila
-100 | 12 | Cambiar contraseña  |   | Pseudo |   | Kraken | Jhon Avila
+100 | 18 | Actualizar perfil  | Actualizar información de perfil  | Pseudo | kraken/features/18 - Actualizar-perfil-a-priori.feature  | Kraken | Jhon Avila
 101 | 13 | Members | Crear un member con datos aleatorios y verificar que se creó | Aleatorios | kraken/features/13 - Members-aleatorios.feature | Kraken | Edna Conde
 102 | 13 | Members | Editar el member creado con un nuevo nombre aleatorio | Aleatorios | kraken/features/13 - Members-aleatorios.feature | Kraken | Edna Conde
 103 | 13 | Members | Eliminar el member creado con datos aleatorios | Aleatorios | kraken/features/13 - Members-aleatorios.feature | Kraken | Edna Conde
