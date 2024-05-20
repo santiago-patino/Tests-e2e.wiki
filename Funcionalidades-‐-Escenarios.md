@@ -176,6 +176,125 @@ Para ejecutar los escenarios recuerde haber realizado todo el proceso de instala
 
 Los 120 escenarios ejecutados, con su respectiva estrategia de generación de datos
 
-| # |Escenario|Ubicación|Funcionalidad|Estrategia|
-|---|---------|---------|-------------|----------|
-| 6 |26. Crear un nuevo post, validar que se cree como borrador | cypress\5.14\cypress\integration\resource\26-escenario.feature |Posts|a-priori|
+ID Escenario | ID Fichero | Funcionalidad | Escenario | Estrategia | Ubicación | Herramienta | Responsable
+-- | -- | -- | -- | -- | -- | -- | --
+1 | 21 | Members | Crear un member con datos a priori y verificar que se creó | A priori | cypress/5.14/cypress/integration/resource/21-escenario.feature | Cypress | Edna Conde
+2 | 22 | Members | Editar el member creado con un nuevo nombre a priori | A priori | cypress/5.14/cypress/integration/resource/22-escenario.feature | Cypress | Edna Conde
+3 | 23 | Members | Eliminar el member creado con datos a priori | A priori | cypress/5.14/cypress/integration/resource/23-escenario.feature | Cypress | Edna Conde
+4 | 24 | Members | Crear un member con email inválido a priori y verificar que se recibe error | A priori | cypress/5.14/cypress/integration/resource/24-escenario.feature | Cypress | Edna Conde
+5 | 25 | Members | Crear un member con nombre inválido a priori y verificar que se recibe error | A priori | cypress/5.14/cypress/integration/resource/25-escenario.feature | Cypress | Edna Conde
+6 | 26 | Crear Post | Crear un nuevo post y validar que se cree como borrador [a-priori] | A priori | cypress/5.14/cypress/integration/resource/26-escenario.feature | Cypress | Santiago Patiño
+7 | 27 | Crear Post | Crear un nuevo post, publicarlo y validar que se visualice [a-priori] | A priori | cypress/5.14/cypress/integration/resource/27-escenario.feature | Cypress | Santiago Patiño
+8 | 28 | Crear Post | Crear un nuevo post, añadir un tag, publicarlo y validar que se visualice [a-priori] | A priori | cypress/5.14/cypress/integration/resource/28-escenario.feature | Cypress | Santiago Patiño
+9 | 29 | Editar Post | Editar un nuevo post, actualizarlo y validar que se visualice la modificacion [a-priori] | A priori | cypress/5.14/cypress/integration/resource/29-escenario.feature | Cypress | Santiago Patiño
+10 | 30 | Eliminar Post | Eliminar post y validar que ya no aparezca en los posts [a-priori] | A priori | cypress/5.14/cypress/integration/resource/30-escenario.feature | Cypress | Santiago Patiño
+11 | 31 | Crear Page | Crear page con datos validos y publicar | A priori | cypress/5.14/cypress/integration/resource/31-escenario.feature | Cypress | Manuel Sanchez
+12 | 32 | Crear Page | Crear Page con titulo  y descripcion con mas de 1000 y 5000 caracteres | A priori | cypress/5.14/cypress/integration/resource/32-escenario.feature | Cypress | Manuel Sanchez
+13 | 33 | Crear Page | Crear page draft con todos sus datos e intentar visualizar | A priori | cypress/5.14/cypress/integration/resource/33-escenario.feature | Cypress | Manuel Sanchez
+14 | 34 | Crear Page | Crear, editar Page y validar actualización | A priori | cypress/5.14/cypress/integration/resource/34-escenario.feature | Cypress | Manuel Sanchez
+15 | 35 | Crear Page | Crear page y validar que sea accesible | A priori | cypress/5.14/cypress/integration/resource/35-escenario.feature | Cypress | Manuel Sanchez
+16 | 36 |   |   | A priori | cypress/5.14/cypress/integration/resource/36-escenario.feature | Cypress | Jhon Avila
+17 | 37 |   |   | A priori | cypress/5.14/cypress/integration/resource/37-escenario.feature | Cypress | Jhon Avila
+18 | 38 |   |   | A priori | cypress/5.14/cypress/integration/resource/38-escenario.feature | Cypress | Jhon Avila
+19 | 39 |   |   | A priori | cypress/5.14/cypress/integration/resource/39-escenario.feature | Cypress | Jhon Avila
+20 | 40 |   |   | A priori | cypress/5.14/cypress/integration/resource/40-escenario.feature | Cypress | Jhon Avila
+21 | 41 | Members | Crear un member con datos pseudoaleatorios y verificar que se creó | Pseudo | cypress/5.14/cypress/integration/resource/41-escenario.feature | Cypress | Edna Conde
+22 | 42 | Members | Editar el member creado con un nuevo nombre pseudoaleatorio | Pseudo | cypress/5.14/cypress/integration/resource/42-escenario.feature | Cypress | Edna Conde
+23 | 43 | Members | Eliminar el member creado con datos pseudoaleatorios | Pseudo | cypress/5.14/cypress/integration/resource/43-escenario.feature | Cypress | Edna Conde
+24 | 44 | Members | Crear un member con email inválido pseudoaleatorio y verificar que se recibe error | Pseudo | cypress/5.14/cypress/integration/resource/44-escenario.feature | Cypress | Edna Conde
+25 | 45 | Members | Crear un member con nombre inválido pseudoaleatorio y verificar que se recibe error | Pseudo | cypress/5.14/cypress/integration/resource/45-escenario.feature | Cypress | Edna Conde
+26 | 46 | Crear Post | Crear un nuevo post y validar que se cree como borrador [pseudo] | Pseudo | cypress/5.14/cypress/integration/resource/46-escenario.feature | Cypress | Santiago Patiño
+27 | 47 | Crear Post | Crear un nuevo post, publicarlo y validar que se visualice [pseudo] | Pseudo | cypress/5.14/cypress/integration/resource/47-escenario.feature | Cypress | Santiago Patiño
+28 | 48 | Crear Post | Crear un nuevo post, añadir un tag, publicarlo y validar que se visualice [pseudo] | Pseudo | cypress/5.14/cypress/integration/resource/48-escenario.feature | Cypress | Santiago Patiño
+29 | 49 | Editar Post | Editar un nuevo post, actualizarlo y validar que se visualice la modificacion [pseudo] | Pseudo | cypress/5.14/cypress/integration/resource/49-escenario.feature | Cypress | Santiago Patiño
+30 | 50 | Eliminar Post | Eliminar post y validar que ya no aparezca en los posts [pseudo] | Pseudo | cypress/5.14/cypress/integration/resource/50-escenario.feature | Cypress | Santiago Patiño
+31 | 51 | Crear Page | Crear page con datos validos y publicar | Pseudo | cypress/5.14/cypress/integration/resource/51-escenario.feature | Cypress | Manuel Sanchez
+32 | 52 | Crear Page | Crear y editar una page con todos sus datos, actualizar y visualizar | Pseudo | cypress/5.14/cypress/integration/resource/52-escenario.feature | Cypress | Manuel Sanchez
+33 | 53 | Crear Page | Crear, eliminar page y validar que no se encuentre page | Pseudo | cypress/5.14/cypress/integration/resource/53-escenario.feature | Cypress | Manuel Sanchez
+34 | 54 | Crear Page | Crear page draft con todos sus datos e intentar acceder | Pseudo | cypress/5.14/cypress/integration/resource/54-escenario.feature | Cypress | Manuel Sanchez
+35 | 55 | Crear Page | Crear page y validar que sea accesible | Pseudo | cypress/5.14/cypress/integration/resource/55-escenario.feature | Cypress | Manuel Sanchez
+36 | 56 |   |   | Pseudo | cypress/5.14/cypress/integration/resource/56-escenario.feature | Cypress | Jhon Avila
+37 | 57 |   |   | Pseudo | cypress/5.14/cypress/integration/resource/57-escenario.feature | Cypress | Jhon Avila
+38 | 58 |   |   | Pseudo | cypress/5.14/cypress/integration/resource/58-escenario.feature | Cypress | Jhon Avila
+39 | 59 |   |   | Pseudo | cypress/5.14/cypress/integration/resource/59-escenario.feature | Cypress | Jhon Avila
+40 | 60 |   |   | Pseudo | cypress/5.14/cypress/integration/resource/60-escenario.feature | Cypress | Jhon Avila
+41 | 61 | Members | Crear un member con datos aleatorios y verificar que se creó | Aleatorios | cypress/5.14/cypress/integration/resource/61-escenario.feature | Cypress | Edna Conde
+42 | 62 | Members | Editar el member creado con un nuevo nombre aleatorio | Aleatorios | cypress/5.14/cypress/integration/resource/62-escenario.feature | Cypress | Edna Conde
+43 | 63 | Members | Eliminar el member creado con datos aleatorios | Aleatorios | cypress/5.14/cypress/integration/resource/63-escenario.feature | Cypress | Edna Conde
+44 | 64 | Members | Crear un member con email inválido aleatorio y verificar que se recibe error | Aleatorios | cypress/5.14/cypress/integration/resource/64-escenario.feature | Cypress | Edna Conde
+45 | 65 | Members | Crear un member con nombre inválido aleatorio y verificar que se recibe error | Aleatorios | cypress/5.14/cypress/integration/resource/65-escenario.feature | Cypress | Edna Conde
+46 | 66 | Crear Post | Crear un nuevo post y validar que se cree como borrador [aleatorio] | Aleatorios | cypress/5.14/cypress/integration/resource/66-escenario.feature | Cypress | Santiago Patiño
+47 | 67 | Crear Post | Crear un nuevo post, publicarlo y validar que se visualice [aleatorio] | Aleatorios | cypress/5.14/cypress/integration/resource/67-escenario.feature | Cypress | Santiago Patiño
+48 | 68 | Crear Post | Crear un nuevo post, añadir un tag, publicarlo y validar que se visualice [aleatorio] | Aleatorios | cypress/5.14/cypress/integration/resource/68-escenario.feature | Cypress | Santiago Patiño
+49 | 69 | Editar Post | Editar un nuevo post, actualizarlo y validar que se visualice la modificacion [aleatorio] | Aleatorios | cypress/5.14/cypress/integration/resource/69-escenario.feature | Cypress | Santiago Patiño
+50 | 70 | Eliminar Post | Eliminar post y validar que ya no aparezca en los posts [aleatorio] | Aleatorios | cypress/5.14/cypress/integration/resource/70-escenario.feature | Cypress | Santiago Patiño
+51 | 71 | Crear Page | Crear page con datos validos y publicar | Aleatorios | cypress/5.14/cypress/integration/resource/71-escenario.feature | Cypress | Manuel Sanchez
+52 | 72 | Crear Page | Crear y editar una page con todos sus datos, actualizar y visualizar | Aleatorios | cypress/5.14/cypress/integration/resource/72-escenario.feature | Cypress | Manuel Sanchez
+53 | 73 | Crear Page | Crear, eliminar page y validar que no se encuentre page | Aleatorios | cypress/5.14/cypress/integration/resource/73-escenario.feature | Cypress | Manuel Sanchez
+54 | 74 | Crear Page | Crear page draft con todos sus datos e intentar acceder | Aleatorios | cypress/5.14/cypress/integration/resource/74-escenario.feature | Cypress | Manuel Sanchez
+55 | 75 | Crear Page | Crear page y validar que sea accesible | Aleatorios | cypress/5.14/cypress/integration/resource/75-escenario.feature | Cypress | Manuel Sanchez
+56 | 76 |   |   | Aleatorios | cypress/5.14/cypress/integration/resource/76-escenario.feature | Cypress | Jhon Avila
+57 | 77 |   |   | Aleatorios | cypress/5.14/cypress/integration/resource/77-escenario.feature | Cypress | Jhon Avila
+58 | 78 |   |   | Aleatorios | cypress/5.14/cypress/integration/resource/78-escenario.feature | Cypress | Jhon Avila
+59 | 79 |   |   | Aleatorios | cypress/5.14/cypress/integration/resource/79-escenario.feature | Cypress | Jhon Avila
+60 | 80 |   |   | Aleatorios | cypress/5.14/cypress/integration/resource/80-escenario.feature | Cypress | Jhon Avila
+61 | 5 | Members | Crear un member con datos a priori y verificar que se creó | A priori | kraken/features/5 - Members-apriori.feature | Kraken | Edna Conde
+62 | 5 | Members | Editar el member creado con un nuevo nombre a priori | A priori | kraken/features/5 - Members-apriori.feature | Kraken | Edna Conde
+63 | 5 | Members | Eliminar el member creado con datos a priori | A priori | kraken/features/5 - Members-apriori.feature | Kraken | Edna Conde
+64 | 5 | Members | Crear un member con email inválido a priori y verificar que se recibe error | A priori | kraken/features/5 - Members-apriori.feature | Kraken | Edna Conde
+65 | 5 | Members | Crear un member con nombre inválido a priori y verificar que se recibe error | A priori | kraken/features/5 - Members-apriori.feature | Kraken | Edna Conde
+66 | 6 | Crear Post | Crear un nuevo post y validar que se cree como borrador [a-priori] | A priori | kraken/features/6 - Posts-a-priori.feature | Kraken | Santiago Patiño
+67 | 6 | Crear Post | Crear un nuevo post, publicarlo y validar que se visualice [a-priori] | A priori | kraken/features/6 - Posts-a-priori.feature | Kraken | Santiago Patiño
+68 | 6 | Crear Post | Crear un nuevo post, añadir un tag, publicarlo y validar que se visualice [a-priori] | A priori | kraken/features/6 - Posts-a-priori.feature | Kraken | Santiago Patiño
+69 | 6 | Editar Post | Editar un nuevo post, actualizarlo y validar que se visualice la modificacion [a-priori] | A priori | kraken/features/6 - Posts-a-priori.feature | Kraken | Santiago Patiño
+70 | 6 | Eliminar Post | Eliminar post y validar que ya no aparezca en los posts [a-priori] | A priori | kraken/features/6 - Posts-a-priori.feature | Kraken | Santiago Patiño
+71 | 7 | Crear Page | Crear una page con todos sus datos, publicar y visualizar | A priori | kraken/features/7 - Page-aleatorio.feature | Kraken | Manuel Sanchez
+72 | 7 | Editar Page | Crear y editar una page con todos sus datos, actualizar y visualizar | A priori | kraken/features/7 - Page-aleatorio.feature | Kraken | Manuel Sanchez
+73 | 7 | Eliminar Page | Crear, eliminar page y validar que no se encuentre page | A priori | kraken/features/7 -Page-aleatorio.feature | Kraken | Manuel Sanchez
+74 | 7 | Crear Page | Crear page draft con todos sus datos e intentar visualizar | A priori | kraken/features/7 - Page-aleatorio.feature | Kraken | Manuel Sanchez
+75 | 7 | Crear page | Crear page, configurar nav y validar que sea accesible | A priori | kraken/features/7 - Page-aleatorio.feature | Kraken | Manuel Sanchez
+76 | 8 | Cambiar contraseña | Cambiar contraseña con contraseña vieja invalida y nuevas contraseñas | A priori | kraken/features/8 - Cambiar_contrasena-a-priori.feature | Kraken | Jhon Avila
+77 | 8 | Cambiar contraseña | Cambiar contraseña con contraseña vieja vacía y nueva contraseña | A priori | kraken/features/8 - Cambiar_contrasena-a-priori.feature | Kraken | Jhon Avila
+78 | 8 | Cambiar contraseña | Cambiar contraseña con contraseña vieja y contraseñas nuevas diferentes | A priori | kraken/features/8 - Cambiar_contrasena-a-priori.feature | Kraken | Jhon Avila
+79 | 8 | Cambiar contraseña | Cambiar contraseña con contraseña vieja y contraseñas nuevas con longitud invalida | A priori | kraken/features/8 - Cambiar_contrasena-a-priori.feature | Kraken | Jhon Avila
+80 | 8 | Cambiar contraseña |   | A priori | kraken/features/8 - Cambiar_contrasena-a-priori.feature | Kraken | Jhon Avila
+81 | 9 | Members | Crear un member con datos pseudoaleatorios y verificar que se creó | Pseudo | kraken/features/9 - Members-pseudo.feature | Kraken | Edna Conde
+82 | 9 | Members | Editar el member creado con un nuevo nombre pseudoaleatorio | Pseudo | kraken/features/9 - Members-pseudo.feature | Kraken | Edna Conde
+83 | 9 | Members | Eliminar el member creado con datos pseudoaleatorios | Pseudo | kraken/features/9 - Members-pseudo.feature | Kraken | Edna Conde
+84 | 9 | Members | Crear un member con email inválido pseudoaleatorio y verificar que se recibe error | Pseudo | kraken/features/9 - Members-pseudo.feature | Kraken | Edna Conde
+85 | 9 | Members | Crear un member con nombre inválido pseudoaleatorio y verificar que se recibe error | Pseudo | kraken/features/9 - Members-pseudo.feature | Kraken | Edna Conde
+86 | 10 | Crear Post | Crear un nuevo post y validar que se cree como borrador [pseudo] | Pseudo | kraken/features/10 - Posts-pseudo.feature | Kraken | Santiago Patiño
+87 | 10 | Crear Post | Crear un nuevo post, publicarlo y validar que se visualice [pseudo] | Pseudo | kraken/features/10 - Posts-pseudo.feature | Kraken | Santiago Patiño
+88 | 10 | Crear Post | Crear un nuevo post, añadir un tag, publicarlo y validar que se visualice [pseudo] | Pseudo | kraken/features/10 - Posts-pseudo.feature | Kraken | Santiago Patiño
+89 | 10 | Editar Post | Editar un nuevo post, actualizarlo y validar que se visualice la modificacion [pseudo] | Pseudo | kraken/features/10 - Posts-pseudo.feature | Kraken | Santiago Patiño
+90 | 10 | Eliminar Post | Eliminar post y validar que ya no aparezca en los posts [pseudo] | Pseudo | kraken/features/10 - Posts-pseudo.feature | Kraken | Santiago Patiño
+91 | 11 | Crear Page | Crear una page con todos sus datos, publicar y visualizar | Pseudo | kraken/features/11 - Page-pseudo.feature | Kraken | Manuel Sanchez
+92 | 11 | Editar Page | Crear y editar una page con todos sus datos, actualizar y visualizar | Pseudo | kraken/features/11 - Page-pseudo.feature | Kraken | Manuel Sanchez
+93 | 11 | Eliminar Page | Crear, eliminar page y validar que no se encuentre page | Pseudo | kraken/features/11 - Page-pseudo.feature | Kraken | Manuel Sanchez
+94 | 11 | Crear Page | Crear page draft con todos sus datos e intentar visualizar | Pseudo | kraken/features/11 - Page-pseudo.feature | Kraken | Manuel Sanchez
+95 | 11 | Crear page | Crear page, configurar nav y validar que sea accesible | Pseudo | kraken/features/11 - Page-pseudo.feature | Kraken | Manuel Sanchez
+96 | 12 |   |   | Pseudo |   | Kraken | Jhon Avila
+97 | 12 |   |   | Pseudo |   | Kraken | Jhon Avila
+98 | 12 |   |   | Pseudo |   | Kraken | Jhon Avila
+99 | 12 |   |   | Pseudo |   | Kraken | Jhon Avila
+100 | 12 |   |   | Pseudo |   | Kraken | Jhon Avila
+101 | 13 | Members | Crear un member con datos aleatorios y verificar que se creó | Aleatorios | kraken/features/13 - Members-aleatorios.feature | Kraken | Edna Conde
+102 | 13 | Members | Editar el member creado con un nuevo nombre aleatorio | Aleatorios | kraken/features/13 - Members-aleatorios.feature | Kraken | Edna Conde
+103 | 13 | Members | Eliminar el member creado con datos aleatorios | Aleatorios | kraken/features/13 - Members-aleatorios.feature | Kraken | Edna Conde
+104 | 13 | Members | Crear un member con email inválido aleatorio y verificar que se recibe error | Aleatorios | kraken/features/13 - Members-aleatorios.feature | Kraken | Edna Conde
+105 | 13 | Members | Crear un member con nombre inválido aleatorio y verificar que se recibe error | Aleatorios | kraken/features/13 - Members-aleatorios.feature | Kraken | Edna Conde
+106 | 14 | Crear Post | Crear un nuevo post y validar que se cree como borrador [aleatorio] | Aleatorios | kraken/features/14 - Posts-aleatorio.feature | Kraken | Santiago Patiño
+107 | 14 | Crear Post | Crear un nuevo post, publicarlo y validar que se visualice [aleatorio] | Aleatorios | kraken/features/14 - Posts-aleatorio.feature | Kraken | Santiago Patiño
+108 | 14 | Crear Post | Crear un nuevo post, añadir un tag, publicarlo y validar que se visualice [aleatorio] | Aleatorios | kraken/features/14 - Posts-aleatorio.feature | Kraken | Santiago Patiño
+109 | 14 | Editar Post | Editar un nuevo post, actualizarlo y validar que se visualice la modificacion [aleatorio] | Aleatorios | kraken/features/14 - Posts-aleatorio.feature | Kraken | Santiago Patiño
+110 | 14 | Eliminar Post | Eliminar post y validar que ya no aparezca en los posts [aleatorio] | Aleatorios | kraken/features/14 - Posts-aleatorio.feature | Kraken | Santiago Patiño
+111 | 15 | Crear Page | Crear una page con todos sus datos, publicar y visualizar | Aleatorios | kraken/features/15 - Page-aleatorio.feature | Kraken | Manuel Sanchez
+112 | 15 | Editar Page | Crear y editar una page con todos sus datos, actualizar y visualizar | Aleatorios | kraken/features/15 - Page-aleatorio.feature | Kraken | Manuel Sanchez
+113 | 15 | Eliminar Page | Crear, eliminar page y validar que no se encuentre page | Aleatorios | kraken/features/15 - Page-aleatorio.feature | Kraken | Manuel Sanchez
+114 | 15 | Crear Page | Crear page draft con todos sus datos e intentar visualizar | Aleatorios | kraken/features/15 - Page-aleatorio.feature | Kraken | Manuel Sanchez
+115 | 15 | Crear page | Crear page, configurar nav y validar que sea accesible | Aleatorios | kraken/features/15 - Page-aleatorio.feature | Kraken | Manuel Sanchez
+116 | 16 |   |   | Aleatorios |   | Kraken | Jhon Avila
+117 | 16 |   |   | Aleatorios |   | Kraken | Jhon Avila
+118 | 16 |   |   | Aleatorios |   | Kraken | Jhon Avila
+119 | 16 |   |   | Aleatorios |   | Kraken | Jhon Avila
+120 | 16 |   |   | Aleatorios |   | Kraken | Jhon Avila
