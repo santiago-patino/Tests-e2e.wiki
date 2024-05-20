@@ -76,7 +76,7 @@ Para esta estrategia se utilizó la librería faker. La librería contiene difer
 
 Para el caso de cypress se instaló faker con el siguiente comando: (Recuerde ubicarse en el directorio principal de cypress `cd cypress`)
 
-`npm install @faker-js/faker@8.4.1`
+`npm install --save-dev @faker-js/faker@8.4.1`
 
 Para el caso de kraken, esta librería NPM [@faker-js/faker](https://github.com/faker-js/faker) ya se encuentra instalada por defecto, así que con haber instalado las dependencias principales indicadas en pasos anteriores no tendrá ningún problema en ejecutar los escenarios
 
