@@ -115,6 +115,7 @@ O si desea ejecutar un solo escenario puede usar el comando `npx cypress run --s
 Para ejecutar los escenarios recuerde haber realizado todo el proceso de instalación detallado en el Readme. Ubicándose dentro del directorio con `cd kraken`, primero seleccione el escenario que desea ejecutar con los comandos que se mencionan a continuación y luego de eso ejecute `npx kraken-node run`
 
 - A priori: (20)
+
     (Seleccionar escenarios a priori members)
 
     `npm run func -- 5`
