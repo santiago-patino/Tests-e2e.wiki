@@ -273,11 +273,11 @@ ID | Archivo | Funcionalidad | Escenario | Estrategia | Ubicación | Herramienta
 93 | 11 | Eliminar Page | Crear, eliminar page y validar que no se encuentre page | Pseudo | kraken/features/11 - Page-pseudo.feature | Kraken | Manuel Sanchez
 94 | 11 | Crear Page | Crear page draft con todos sus datos e intentar visualizar | Pseudo | kraken/features/11 - Page-pseudo.feature | Kraken | Manuel Sanchez
 95 | 11 | Crear page | Crear page, configurar nav y validar que sea accesible | Pseudo | kraken/features/11 - Page-pseudo.feature | Kraken | Manuel Sanchez
-96 | 12 |   |   | Pseudo |   | Kraken | Jhon Avila
-97 | 12 |   |   | Pseudo |   | Kraken | Jhon Avila
-98 | 12 |   |   | Pseudo |   | Kraken | Jhon Avila
-99 | 12 |   |   | Pseudo |   | Kraken | Jhon Avila
-100 | 12 |   |   | Pseudo |   | Kraken | Jhon Avila
+96 | 12 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja y contraseñas nuevas con longitud invalida  | Pseudo | kraken/features/12 - Cambiar_contrasena-pseudo.feature  | Kraken | Jhon Avila
+97 | 12 | Cambiar contraseña | Cambiar contraseña con contraseña vieja vacía y nueva contraseña  | Pseudo | kraken/features/12 - Cambiar_contrasena-pseudo.feature  | Kraken | Jhon Avila
+98 | 12 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja y contraseñas nuevas diferentes  | Pseudo | kraken/features/12 - Cambiar_contrasena-pseudo.feature  | Kraken | Jhon Avila
+99 | 12 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja y contraseñas nuevas con longitud invalida  | Pseudo | kraken/features/12 - Cambiar_contrasena-pseudo.feature  | Kraken | Jhon Avila
+100 | 12 | Cambiar contraseña  |   | Pseudo |   | Kraken | Jhon Avila
 101 | 13 | Members | Crear un member con datos aleatorios y verificar que se creó | Aleatorios | kraken/features/13 - Members-aleatorios.feature | Kraken | Edna Conde
 102 | 13 | Members | Editar el member creado con un nuevo nombre aleatorio | Aleatorios | kraken/features/13 - Members-aleatorios.feature | Kraken | Edna Conde
 103 | 13 | Members | Eliminar el member creado con datos aleatorios | Aleatorios | kraken/features/13 - Members-aleatorios.feature | Kraken | Edna Conde
@@ -293,8 +293,8 @@ ID | Archivo | Funcionalidad | Escenario | Estrategia | Ubicación | Herramienta
 113 | 15 | Eliminar Page | Crear, eliminar page y validar que no se encuentre page | Aleatorios | kraken/features/15 - Page-aleatorio.feature | Kraken | Manuel Sanchez
 114 | 15 | Crear Page | Crear page draft con todos sus datos e intentar visualizar | Aleatorios | kraken/features/15 - Page-aleatorio.feature | Kraken | Manuel Sanchez
 115 | 15 | Crear page | Crear page, configurar nav y validar que sea accesible | Aleatorios | kraken/features/15 - Page-aleatorio.feature | Kraken | Manuel Sanchez
-116 | 16 |   |   | Aleatorios |   | Kraken | Jhon Avila
-117 | 16 |   |   | Aleatorios |   | Kraken | Jhon Avila
-118 | 16 |   |   | Aleatorios |   | Kraken | Jhon Avila
-119 | 16 |   |   | Aleatorios |   | Kraken | Jhon Avila
-120 | 16 |   |   | Aleatorios |   | Kraken | Jhon Avila
+116 | 16 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja y contraseñas nuevas con longitud invalida  | Aleatorios | kraken/features/16 - Cambiar_contrasena-aleatorio.feature  | Kraken | Jhon Avila
+117 | 16 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja vacía y nueva contraseña  | Aleatorios | kraken/features/16 - Cambiar_contrasena-aleatorio.feature  | Kraken | Jhon Avila
+118 | 16 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja y contraseñas nuevas diferentes  | Aleatorios | kraken/features/16 - Cambiar_contrasena-aleatorio.feature  | Kraken | Jhon Avila
+119 | 16 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja y contraseñas nuevas con longitud invalida  | Aleatorios | kraken/features/16 - Cambiar_contrasena-aleatorio.feature  | Kraken | Jhon Avila
+120 | 16 | Cambiar contraseña  |   | Aleatorios |   | Kraken | Jhon Avila
