@@ -176,7 +176,7 @@ Para ejecutar los escenarios recuerde haber realizado todo el proceso de instala
 
 Los 120 escenarios ejecutados, con su respectiva estrategia de generación de datos
 
-ID Escenario | ID Fichero | Funcionalidad | Escenario | Estrategia | Ubicación | Herramienta | Responsable
+ID | Archivo | Funcionalidad | Escenario | Estrategia | Ubicación | Herramienta | Responsable
 -- | -- | -- | -- | -- | -- | -- | --
 1 | 21 | Members | Crear un member con datos a priori y verificar que se creó | A priori | cypress/5.14/cypress/integration/resource/21-escenario.feature | Cypress | Edna Conde
 2 | 22 | Members | Editar el member creado con un nuevo nombre a priori | A priori | cypress/5.14/cypress/integration/resource/22-escenario.feature | Cypress | Edna Conde
