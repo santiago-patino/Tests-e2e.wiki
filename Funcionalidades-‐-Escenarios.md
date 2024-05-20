@@ -297,4 +297,4 @@ ID | Archivo | Funcionalidad | Escenario | Estrategia | Ubicación | Herramienta
 117 | 16 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja vacía y nueva contraseña  | Aleatorios | kraken/features/16 - Cambiar_contrasena-aleatorio.feature  | Kraken | Jhon Avila
 118 | 16 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja y contraseñas nuevas diferentes  | Aleatorios | kraken/features/16 - Cambiar_contrasena-aleatorio.feature  | Kraken | Jhon Avila
 119 | 16 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja y contraseñas nuevas con longitud invalida  | Aleatorios | kraken/features/16 - Cambiar_contrasena-aleatorio.feature  | Kraken | Jhon Avila
-120 | 16 | Cambiar contraseña  |   | Aleatorios |   | Kraken | Jhon Avila
+120 | 19 | Actualizar perfil  | Actualizar información de perfil  | Aleatorios | kraken/features/18 - Actualizar-perfil-a-priori.feature  | Kraken | Jhon Avila
