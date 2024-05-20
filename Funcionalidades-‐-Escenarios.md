@@ -112,7 +112,7 @@ Luego de ubicarse en la carpeta cypress/5.14 con `cd cypress` y `cd 5.14`, selec
 O si desea ejecutar un solo escenario puede usar el comando `npx cypress run --spec "cypress/integration/resource/#-escenario.feature"`, por ejemplo, para el escenario 21 el comando sería `npx cypress run --spec "cypress/integration/resource/21-escenario.feature"`
 
 ### Escenarios en kraken: (60 escenarios)
-Para ejecutar los escenarios recuerde haber realizado todo el proceso de instalación detallado en el Readme. Ubicándose dentro del directorio con `cd kraken`, primero seleccione los escenarios que desea ejecutar con los comandos que se mencionan a continuación y luego de eso ejecute `npx kraken-node run`
+Para ejecutar los escenarios recuerde haber realizado todo el proceso de instalación detallado en el Readme. Ubicándose dentro del directorio con `cd kraken`, primero seleccione el escenario que desea ejecutar con los comandos que se mencionan a continuación y luego de eso ejecute `npx kraken-node run`
 
 - A priori: (20)
     (Seleccionar escenarios a priori members)
