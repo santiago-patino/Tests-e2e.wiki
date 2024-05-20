@@ -193,11 +193,11 @@ ID | Archivo | Funcionalidad | Escenario | Estrategia | Ubicación | Herramienta
 13 | 33 | Crear Page | Crear page draft con todos sus datos e intentar visualizar | A priori | cypress/5.14/cypress/integration/resource/33-escenario.feature | Cypress | Manuel Sanchez
 14 | 34 | Crear Page | Crear, editar Page y validar actualización | A priori | cypress/5.14/cypress/integration/resource/34-escenario.feature | Cypress | Manuel Sanchez
 15 | 35 | Crear Page | Crear page y validar que sea accesible | A priori | cypress/5.14/cypress/integration/resource/35-escenario.feature | Cypress | Manuel Sanchez
-16 | 36 |   |   | A priori | cypress/5.14/cypress/integration/resource/36-escenario.feature | Cypress | Jhon Avila
-17 | 37 |   |   | A priori | cypress/5.14/cypress/integration/resource/37-escenario.feature | Cypress | Jhon Avila
-18 | 38 |   |   | A priori | cypress/5.14/cypress/integration/resource/38-escenario.feature | Cypress | Jhon Avila
-19 | 39 |   |   | A priori | cypress/5.14/cypress/integration/resource/39-escenario.feature | Cypress | Jhon Avila
-20 | 40 |   |   | A priori | cypress/5.14/cypress/integration/resource/40-escenario.feature | Cypress | Jhon Avila
+16 | 36 |  Cambiar contraseña |  Cambiar contraseña con contraseña vieja invalida y nueva contraseña | A priori | cypress/5.14/cypress/integration/resource/36-escenario.feature | Cypress | Jhon Avila
+17 | 37 | Cambiar contraseña  |  Cambiar contraseña con contraseña vieja vacía y nueva contraseña | A priori | cypress/5.14/cypress/integration/resource/37-escenario.feature | Cypress | Jhon Avila
+18 | 38 | Cambiar contraseña  |  Cambiar contraseña con contraseña vieja y contraseñas nuevas diferentes | A priori | cypress/5.14/cypress/integration/resource/38-escenario.feature | Cypress | Jhon Avila
+19 | 39 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja y contraseñas nuevas con longitud invalida  | A priori | cypress/5.14/cypress/integration/resource/39-escenario.feature | Cypress | Jhon Avila
+20 | 40 |  Cambiar contraseña |   | A priori | cypress/5.14/cypress/integration/resource/40-escenario.feature | Cypress | Jhon Avila
 21 | 41 | Members | Crear un member con datos pseudoaleatorios y verificar que se creó | Pseudo | cypress/5.14/cypress/integration/resource/41-escenario.feature | Cypress | Edna Conde
 22 | 42 | Members | Editar el member creado con un nuevo nombre pseudoaleatorio | Pseudo | cypress/5.14/cypress/integration/resource/42-escenario.feature | Cypress | Edna Conde
 23 | 43 | Members | Eliminar el member creado con datos pseudoaleatorios | Pseudo | cypress/5.14/cypress/integration/resource/43-escenario.feature | Cypress | Edna Conde
@@ -213,11 +213,11 @@ ID | Archivo | Funcionalidad | Escenario | Estrategia | Ubicación | Herramienta
 33 | 53 | Crear Page | Crear, eliminar page y validar que no se encuentre page | Pseudo | cypress/5.14/cypress/integration/resource/53-escenario.feature | Cypress | Manuel Sanchez
 34 | 54 | Crear Page | Crear page draft con todos sus datos e intentar acceder | Pseudo | cypress/5.14/cypress/integration/resource/54-escenario.feature | Cypress | Manuel Sanchez
 35 | 55 | Crear Page | Crear page y validar que sea accesible | Pseudo | cypress/5.14/cypress/integration/resource/55-escenario.feature | Cypress | Manuel Sanchez
-36 | 56 |   |   | Pseudo | cypress/5.14/cypress/integration/resource/56-escenario.feature | Cypress | Jhon Avila
-37 | 57 |   |   | Pseudo | cypress/5.14/cypress/integration/resource/57-escenario.feature | Cypress | Jhon Avila
-38 | 58 |   |   | Pseudo | cypress/5.14/cypress/integration/resource/58-escenario.feature | Cypress | Jhon Avila
-39 | 59 |   |   | Pseudo | cypress/5.14/cypress/integration/resource/59-escenario.feature | Cypress | Jhon Avila
-40 | 60 |   |   | Pseudo | cypress/5.14/cypress/integration/resource/60-escenario.feature | Cypress | Jhon Avila
+36 | 56 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja invalida y nueva contraseña  | Pseudo | cypress/5.14/cypress/integration/resource/56-escenario.feature | Cypress | Jhon Avila
+37 | 57 | Cambiar contraseña  |  Cambiar contraseña con contraseña vieja vacía y nueva contraseña  | Pseudo | cypress/5.14/cypress/integration/resource/57-escenario.feature | Cypress | Jhon Avila
+38 | 58 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja y contraseñas nuevas diferentes  | Pseudo | cypress/5.14/cypress/integration/resource/58-escenario.feature | Cypress | Jhon Avila
+39 | 59 | Cambiar contraseña | Cambiar contraseña con contraseña vieja y contraseñas nuevas con longitud invalida  | Pseudo | cypress/5.14/cypress/integration/resource/59-escenario.feature | Cypress | Jhon Avila
+40 | 60 | Cambiar contraseña  |   | Pseudo | cypress/5.14/cypress/integration/resource/60-escenario.feature | Cypress | Jhon Avila
 41 | 61 | Members | Crear un member con datos aleatorios y verificar que se creó | Aleatorios | cypress/5.14/cypress/integration/resource/61-escenario.feature | Cypress | Edna Conde
 42 | 62 | Members | Editar el member creado con un nuevo nombre aleatorio | Aleatorios | cypress/5.14/cypress/integration/resource/62-escenario.feature | Cypress | Edna Conde
 43 | 63 | Members | Eliminar el member creado con datos aleatorios | Aleatorios | cypress/5.14/cypress/integration/resource/63-escenario.feature | Cypress | Edna Conde
@@ -233,11 +233,11 @@ ID | Archivo | Funcionalidad | Escenario | Estrategia | Ubicación | Herramienta
 53 | 73 | Crear Page | Crear, eliminar page y validar que no se encuentre page | Aleatorios | cypress/5.14/cypress/integration/resource/73-escenario.feature | Cypress | Manuel Sanchez
 54 | 74 | Crear Page | Crear page draft con todos sus datos e intentar acceder | Aleatorios | cypress/5.14/cypress/integration/resource/74-escenario.feature | Cypress | Manuel Sanchez
 55 | 75 | Crear Page | Crear page y validar que sea accesible | Aleatorios | cypress/5.14/cypress/integration/resource/75-escenario.feature | Cypress | Manuel Sanchez
-56 | 76 |   |   | Aleatorios | cypress/5.14/cypress/integration/resource/76-escenario.feature | Cypress | Jhon Avila
-57 | 77 |   |   | Aleatorios | cypress/5.14/cypress/integration/resource/77-escenario.feature | Cypress | Jhon Avila
-58 | 78 |   |   | Aleatorios | cypress/5.14/cypress/integration/resource/78-escenario.feature | Cypress | Jhon Avila
-59 | 79 |   |   | Aleatorios | cypress/5.14/cypress/integration/resource/79-escenario.feature | Cypress | Jhon Avila
-60 | 80 |   |   | Aleatorios | cypress/5.14/cypress/integration/resource/80-escenario.feature | Cypress | Jhon Avila
+56 | 76 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja invalida y nueva contraseña  | Aleatorios | cypress/5.14/cypress/integration/resource/76-escenario.feature | Cypress | Jhon Avila
+57 | 77 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja vacía y nueva contraseña | Aleatorios | cypress/5.14/cypress/integration/resource/77-escenario.feature | Cypress | Jhon Avila
+58 | 78 | Cambiar contraseña  | Cambiar contraseña con contraseña vieja y contraseñas nuevas diferentes  | Aleatorios | cypress/5.14/cypress/integration/resource/78-escenario.feature | Cypress | Jhon Avila
+59 | 79 | Cambiar contraseña  |  Cambiar contraseña con contraseña vieja y contraseñas nuevas con longitud invalida | Aleatorios | cypress/5.14/cypress/integration/resource/79-escenario.feature | Cypress | Jhon Avila
+60 | 80 | Cambiar contraseña  |   | Aleatorios | cypress/5.14/cypress/integration/resource/80-escenario.feature | Cypress | Jhon Avila
 61 | 5 | Members | Crear un member con datos a priori y verificar que se creó | A priori | kraken/features/5 - Members-apriori.feature | Kraken | Edna Conde
 62 | 5 | Members | Editar el member creado con un nuevo nombre a priori | A priori | kraken/features/5 - Members-apriori.feature | Kraken | Edna Conde
 63 | 5 | Members | Eliminar el member creado con datos a priori | A priori | kraken/features/5 - Members-apriori.feature | Kraken | Edna Conde
